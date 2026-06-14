@@ -1,0 +1,92 @@
+{
+  "name": "Sanusi Oluwafisayomi Samuel",
+  "brand": "faY0Tech Co.",
+  "tagline": "Building High-Converting Websites for Businesses",
+  "description": "I build modern, high-converting websites for businesses, brands, restaurants, service providers, and startups across Nigeria and internationally. My focus is creating websites that do more than look good. Every project is designed to improve credibility, generate leads, increase customer engagement, and help businesses grow online.",
+  "location": "Lagos, Nigeria",
+  "timezone": "WAT (UTC+1)",
+  "markets": [
+    "Nigeria",
+    "USA",
+    "UK",
+    "Australia",
+    "Bahrain",
+    "Dubai",
+    "India"
+  ],
+  "contact": {
+    "email": "sanusisamwell609@gmail.com",
+    "phone": "+234 902 512 3768",
+    "whatsapp": "+234 815 947 6708"
+  },
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/oluwafisayomi-sanusi-b7b445343",
+    "twitter": "https://x.com/thereal_yomi",
+    "github": "https://github.com",
+    "instagram": "https://instagram.com"
+  },
+  "stats": {
+    "experience": "1+ years",
+    "projects": "15+",
+    "markets": 7
+  },
+  "services": [
+    {
+      "title": "Website Design & Development",
+      "description": "Custom-built, high-converting websites tailored to your business goals"
+    },
+    {
+      "title": "Full-Stack Development",
+      "description": "End-to-end web solutions with frontend, backend, and database integration"
+    },
+    {
+      "title": "Business Website Specialist",
+      "description": "Websites designed specifically for lead generation and customer engagement"
+    },
+    {
+      "title": "Mobile-First Responsive Design",
+      "description": "Optimized experiences across all devices and screen sizes"
+    },
+    {
+      "title": "Performance Optimization",
+      "description": "Fast-loading, SEO-optimized websites that rank and convert"
+    },
+    {
+      "title": "AI-Assisted Development",
+      "description": "Leveraging cutting-edge AI tools for faster, smarter development"
+    }
+  ],
+  "skills": {
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Three.js",
+      "GSAP"
+    ],
+    "backend": [
+      "Node.js",
+      "Express",
+      "REST APIs",
+      "Database Design"
+    ],
+    "tools": [
+      "Git & GitHub",
+      "VS Code",
+      "Figma",
+      "AI Tools (Claude, GPT)",
+      "Web Performance Tools"
+    ],
+    "specialties": [
+      "High-Converting Design",
+      "Performance Optimization",
+      "SEO & Schema Markup",
+      "Mobile Responsiveness",
+      "Accessibility (WCAG)"
+    ]
+  }
+}

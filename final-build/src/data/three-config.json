@@ -1,0 +1,81 @@
+{
+  "colors": {
+    "primary": "#00F5FF",
+    "primaryRGB": "0, 245, 255",
+    "accent": "#D4AF37",
+    "accentRGB": "212, 175, 55",
+    "background": "#0A0A0A",
+    "backgroundRGB": "10, 10, 10",
+    "surface": "#111111",
+    "surfaceRGB": "17, 17, 17",
+    "text": "#FFFFFF",
+    "textMuted": "#9CA3AF"
+  },
+  "3d": {
+    "hero": {
+      "enableCanvas": true,
+      "cameraZ": 5,
+      "fogDensity": 0.02,
+      "torusKnot": {
+        "radius": 1.2,
+        "tube": 0.35,
+        "tubularSegments": 128,
+        "radialSegments": 32,
+        "p": 2,
+        "q": 3,
+        "color": "#00F5FF",
+        "opacity": 0.35
+      },
+      "innerTorus": {
+        "radius": 1.0,
+        "tube": 0.25,
+        "tubularSegments": 64,
+        "radialSegments": 16,
+        "color": "#D4AF37",
+        "opacity": 0.08
+      }
+    },
+    "particles": {
+      "desktopCount": 150,
+      "mobileCount": 50,
+      "tabletCount": 75,
+      "size": 0.02,
+      "opacity": 0.6,
+      "speed": 0.002
+    },
+    "skillSphere": {
+      "radius": 2.0,
+      "tagCount": 20,
+      "rotationSpeed": 0.0005,
+      "color": "#D4AF37"
+    },
+    "fallback": "css-gradient",
+    "mobileThreshold": 768
+  },
+  "animations": {
+    "scrollTrigger": {
+      "enabled": true,
+      "smoothScroll": true
+    },
+    "customCursor": {
+      "enabled": true,
+      "magnetic": true,
+      "desktopOnly": true
+    },
+    "glassmorphism": {
+      "enabled": true,
+      "backdropBlur": "18px"
+    },
+    "fadeOnScroll": {
+      "enabled": true,
+      "threshold": 0.2
+    }
+  },
+  "performance": {
+    "pixelRatio": 2,
+    "antialias": true,
+    "targetFPS": 60,
+    "autoDisableOn3G": true,
+    "preloadImages": true
+  }
+}

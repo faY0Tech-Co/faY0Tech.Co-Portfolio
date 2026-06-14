@@ -1,0 +1,8 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" rx="80" fill="#0A0A0A"/>
+  <circle cx="450" cy="450" r="330" fill="#111827" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M261 560c63-102 125-153 187-153 65 0 129 51 192 153" stroke="#D4AF37" stroke-width="32" stroke-linecap="round"/>
+  <circle cx="450" cy="318" r="96" fill="#2563EB"/>
+  <text x="450" y="680" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" fill="#F8FAFC">faY0</text>
+  <text x="450" y="742" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="8" fill="#D4AF37">TECH CO.</text>
+</svg>

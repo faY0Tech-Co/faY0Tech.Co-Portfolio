@@ -1,0 +1,118 @@
+[
+  {
+    "id": "kofoshi-nigerian-kitchen",
+    "title": "Kofoshi Nigerian Kitchen",
+    "category": "restaurant",
+    "location": "Houston, TX, USA",
+    "description": "Premium Nigerian restaurant website showcasing authentic dishes, owner story, and mobile-first customer engagement. Features menu hierarchy, customer testimonials (4.6 stars, 261 reviews), and seamless mobile ordering actions.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "Responsive Design", "SEO Schema"],
+    "image": "/images/projects/kofoshi-nigerian-kitchen.jpg",
+    "featured": true,
+    "stats": {
+      "rating": 4.6,
+      "reviews": 261,
+      "highlight": "Black & Women-Owned"
+    }
+  },
+  {
+    "id": "swan-towers-hotel",
+    "title": "Swan Towers Hotel",
+    "category": "hospitality",
+    "location": "Bahrain",
+    "description": "Luxury hotel booking website with premium dark theme, elegant design, and seamless reservation system. Showcases facilities, room galleries, and guest services.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    "image": "/images/projects/swan-towers-hotel.jpg",
+    "featured": true
+  },
+  {
+    "id": "tamberman-restaurant",
+    "title": "Tamberman Restaurant",
+    "category": "restaurant",
+    "location": "Abeokuta, Nigeria",
+    "description": "Restaurant website with modern design, menu showcase, and customer engagement features. Mobile-friendly with quick access to ordering and contact information.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    "image": "/images/projects/tamberman-restaurant.jpg",
+    "featured": true
+  },
+  {
+    "id": "jevenom-hotel",
+    "title": "Jevenom Hotel",
+    "category": "hospitality",
+    "location": "Ibafo, Ogun, Nigeria",
+    "description": "Hotel website featuring room galleries, amenities, booking system, and guest testimonials. Clean, professional design with strong conversion focus.",
+    "tech": ["HTML5", "CSS3", "JavaScript"],
+    "image": "/images/projects/jevenom-hotel.jpg",
+    "featured": false
+  },
+  {
+    "id": "the-bams-salon",
+    "title": "The Bams Unisex Salon",
+    "category": "beauty",
+    "location": "Mowe, Ogun, Nigeria",
+    "description": "Premium luxury salon website with portfolio gallery, service listings, booking widget, and team profiles. Dark luxury theme with gold accents.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Gallery Lightbox"],
+    "image": "/images/projects/the-bams-salon.jpg",
+    "featured": false
+  },
+  {
+    "id": "hugs-mugs-cafe",
+    "title": "Hugs & Mugs Cafe",
+    "category": "cafe",
+    "location": "Abuja, Nigeria",
+    "description": "Cozy cafe website with ambiance showcase, menu display, and customer engagement. Focused on creating a welcoming online presence for the brand.",
+    "tech": ["HTML5", "CSS3", "JavaScript"],
+    "image": "/images/projects/hugs-mugs-cafe.jpg",
+    "featured": false
+  },
+  {
+    "id": "rehome-brisbane",
+    "title": "Rehome Brisbane",
+    "category": "real-estate",
+    "location": "Brisbane, Australia",
+    "description": "Property and housing website designed to showcase housing opportunities, streamline user inquiries, and provide professional online presence.",
+    "tech": ["React", "Tailwind CSS", "Responsive Design"],
+    "image": "/images/projects/rehome-brisbane.jpg",
+    "featured": true,
+    "link": "https://rehome-brisbane–fay0tech.replit.app/"
+  },
+  {
+    "id": "command-day-school",
+    "title": "Command Day Secondary School",
+    "category": "education",
+    "location": "Oshodi, Lagos, Nigeria",
+    "description": "Educational institution website providing school information, news updates, enrollment details, and alumni engagement. Professional design reflecting institutional values.",
+    "tech": ["HTML5", "CSS3", "JavaScript"],
+    "image": "/images/projects/command-day-school.jpg",
+    "featured": false
+  },
+  {
+    "id": "skayway-logistics",
+    "title": "SkayWay Logistics",
+    "category": "logistics",
+    "location": "Abeokuta, Nigeria",
+    "description": "Logistics and shipping company website with service showcasing, quote requests, and tracking information. Professional B2B focused design.",
+    "tech": ["HTML5", "CSS3", "JavaScript"],
+    "image": "/images/projects/skayway-logistics.jpg",
+    "featured": false
+  },
+  {
+    "id": "sipndrink-cocktails",
+    "title": "SipNdrink Cocktails",
+    "category": "bar-beverage",
+    "location": "Ikeja, Lagos, Nigeria",
+    "description": "Premium bar and cocktail lounge website with drink menu, ambiance gallery, event hosting information, and reservation system.",
+    "tech": ["HTML5", "CSS3", "JavaScript"],
+    "image": "/images/projects/sipndrink-cocktails.jpg",
+    "featured": false
+  },
+  {
+    "id": "vicaries-royal-hotel",
+    "title": "Vicaries Royal Hotel",
+    "category": "hospitality",
+    "location": "Ogun, Nigeria",
+    "description": "Luxury hotel website with room galleries, amenities, restaurant menu, and event space information. Premium design with seamless booking integration.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    "image": "/images/projects/vicaries-royal-hotel.jpg",
+    "featured": false
+  }
+]
